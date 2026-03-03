@@ -1,0 +1,37 @@
+{
+  "cookies": [
+    {
+      "name": "session_id",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI5ODc2NSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AdmFua2F2c3RhbmthLmRldiIsImlhdCI6MTcwOTQ1NjAwMCwiZXhwIjoxNzQxMDc4NDAwfQ.fk3Jd8x2kQ9mP5aR7tY4wZ6bN1cV0hLsUoFgXiEjDn",
+      "domain": "admin.internal.example.com",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "csrf_token",
+      "value": "a8f3e2d1c0b9a8f7e6d5c4b3a2f1e0d9",
+      "domain": "admin.internal.example.com",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://admin.internal.example.com",
+      "localStorage": [
+        {
+          "name": "auth_token",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI5ODc2NSIsInJvbGUiOiJhZG1pbiIsInNjb3BlcyI6WyJyZWFkOnVzZXJzIiwid3JpdGU6dXNlcnMiLCJhZG1pbjpkYXNoYm9hcmQiXX0.mN2bR4xK7jF8cP9dQ0wT3vA6sY5zH1eL2iG4kJ3nO5"
+        },
+        {
+          "name": "refresh_token",
+          "value": "rt_v2_a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0"
+        }
+      ]
+    }
+  ]
+}

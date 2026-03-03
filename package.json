@@ -1,0 +1,12 @@
+{
+  "name": "test-automation",
+  "version": "1.0.0",
+  "description": "E2E tests for admin portal",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.0"
+  }
+}
